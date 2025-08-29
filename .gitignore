@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.so
+.env
+.pytest_cache
+.venv/
+.vscode/
+.idea/
+*.db
+chromadb/
